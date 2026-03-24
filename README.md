@@ -1,10 +1,6 @@
-<<<<<<< HEAD
-# port-scanner
-A lightweight, socket-based port scanning tool built with Python.
-=======
 # Python Port Scanner
 
-[cite_start]A lightweight, socket-based port scanning tool built with Python. [cite_start]This tool is designed to identify open TCP ports on a target network or system to assist with basic network vulnerability assessments. 
+A lightweight, socket-based port scanning tool built with Python. [cite_start]This tool is designed to identify open TCP ports on a target network or system to assist with basic network vulnerability assessments. 
 
 ## Features
 * [cite_start]**Socket-based Scanning:** Uses Python's native `socket` library for direct network communication.
@@ -20,4 +16,3 @@ A lightweight, socket-based port scanning tool built with Python.
    ```bash
    git clone [https://github.com/yourusername/python-port-scanner.git](https://github.com/yourusername/python-port-scanner.git)
    cd python-port-scanner
->>>>>>> 11ac936 (Initial commit: Add scanner script, README, and .gitignore)
